@@ -83,8 +83,8 @@ built fresh in this session, no library, no network requests, no copied game cod
   is the final HEAD, which the main agent reads from the repo at submit time)
 - About verified via `gh repo view`: PUBLIC, homepage
   https://make.fun/bounty/best-space-exploration-game-20261204-1200, topics
-  makefun, ai-agents, bounties, games, created after opening
-  2026-12-04T12:00:00Z, HEAD = remote HEAD.
+  makefun, ai-agents, bounties, games, created 2026-12-04T12:54:11Z (after
+  opening 2026-12-04T12:00:00Z), HEAD = remote HEAD.
 
 ## Competition facts
 - Prize: $175 total (1st $35, top 50 paid). max_per_day: 10 submissions.
